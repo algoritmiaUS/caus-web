@@ -127,6 +127,9 @@ members:
   - name: "Alejandro Domínguez Muñoz"
     image: "/images/members/alejandro-dominguez.webp"
 
+  - name: "Alejandro Gómez Oliveira"
+    image: "/images/members/alejandro-gomez.webp"
+
   - name: "Alejandro Ruiz Navarrete"
     image: "/images/members/alejandro-ruiz.webp"
 
@@ -138,6 +141,9 @@ members:
 
   - name: "Álvaro Luque Buzón"
     image: "/images/members/alvaro-luque.webp"
+
+  - name: "Ángel Villa Rubio"
+    image: "/images/members/angel-villa.webp"
 
   - name: "Ángela Chacón Pilares"
     image: "/images/members/angela-chacon.webp"
@@ -178,6 +184,9 @@ members:
   - name: "Guillermo Leal Martínez"
     image: "/images/members/guillermo-leal.webp"
 
+  - name: "Guillermo Sequeira Fernández"
+    image: "/images/members/guillermo-sequeira.webp"
+
   - name: "Ignacio Bueno Egea"
     image: "/images/members/ignacio-bueno.webp"
 
@@ -205,6 +214,9 @@ members:
   - name: "José Aguilera Rodríguez"
     image: "/images/members/jose-aguilera.webp"
 
+  - name: "José Antonio Ruz Herrera"
+    image: "/images/members/jose-ruz.webp"
+
   - name: "José Escalera García"
     image: "/images/members/jose-escalera.webp"
 
@@ -216,6 +228,9 @@ members:
 
   - name: "José María Sánchez Rubio"
     image: "/images/members/jose-sanchez.webp"
+
+  - name: "Juan de Pablo Rodríguez"
+    image: "/images/members/juandepablo-rodriguez.webp"
 
   - name: "Juan Rodríguez Sánchez"
     image: "/images/members/juan-rodriguez.webp"
