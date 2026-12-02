@@ -136,8 +136,17 @@ members:
   - name: "Alfredo Bolaños Sevillano"
     image: "/images/members/alfredo-bolanos.webp"
 
+  - name: "Álvaro Alcón Cordero"
+    image: "/images/members/alvaro-alcon.webp"
+
   - name: "Álvaro Luque Buzón"
     image: "/images/members/alvaro-luque.webp"
+
+  - name: "Ángela Chacón Pilares"
+    image: "/images/members/angela-chacon.webp"
+
+  - name: "Antonio Jesús Rendón Pérez"
+    image: "/images/members/antonio-rendon.webp"
 
   - name: "Arnau Márquez Torres"
     image: "/images/members/arnau-marquez.webp"
@@ -148,11 +157,17 @@ members:
   - name: "Carlos Gamito Moreno"
     image: "/images/members/carlos-gamito.webp"
 
+  - name: "Daniel Cancela Corrales"
+    image: "/images/members/daniel-cancela.webp"
+
   - name: "Daniel García Carretero"
     image: "/images/members/daniel-garcia.webp"
 
   - name: "Darío Santos San Juan"
     image: "/images/members/dario-santos.webp"
+
+  - name: "Esperanza del Moral Moreno"
+    image: "/images/members/esperanza-delmoral.webp"
 
   - name: "Francisco Morano Sánchez"
     image: "/images/members/francisco-morano.webp"
@@ -166,6 +181,9 @@ members:
   - name: "Guillermo Leal Martínez"
     image: "/images/members/guillermo-leal.webp"
 
+  - name: "Guillermo Sequeira"
+    image: "/images/members/guillermo-sequeira.webp"
+
   - name: "Ignacio Bueno Egea"
     image: "/images/members/ignacio-bueno.webp"
 
@@ -174,6 +192,9 @@ members:
 
   - name: "Jacobo Tagua Santana"
     image: "/images/members/jacobo-tagua.webp"
+
+  - name: "Javier Giménez Cabanillas"
+    image: "/images/members/javier-gimenez.webp"
 
   - name: "Javier Ruiz Navarrete"
     image: "/images/members/javier-ruiz.webp"
@@ -202,11 +223,20 @@ members:
   - name: "José María Sánchez Rubio"
     image: "/images/members/jose-sanchez.webp"
 
+  - name: "Juan de Pablo Rodríguez"
+    image: "/images/members/juandepablo-rodriguez.webp"
+
   - name: "Juan Rodríguez Sánchez"
     image: "/images/members/juan-rodriguez.webp"
 
+  - name: "Julia Cortes Pacheco"
+    image: "/images/members/julia-cortes.webp"
+
   - name: "Karim Elhaidini López"
     image: "/images/members/karim-elhaidini.webp"
+
+  - name: "Laura Carmona Mamani"
+    image: "/images/members/laura-carmona.webp"
 
   - name: "Lorenzo Marañón Piñero"
     image: "/images/members/lorenzo-maranon.webp"
@@ -232,11 +262,17 @@ members:
   - name: "Pablo Palomar Carvajal"
     image: "/images/members/pablo-palomar.webp"
 
+  - name: "Raúl de las Casas Sánchez"
+    image: "/images/members/raul-delascasas.webp"
+
   - name: "Rocío Colete López"
     image: "/images/members/rocio-colete.webp"
 
   - name: "Salvador Diaz Román"
     image: "/images/members/salvador-diaz.webp"
+
+  - name: "Samuel Ruperto Toro"
+    image: "/images/members/samuel-ruperto.webp"
 
   - name: "Sara Reyes Merino"
     image: "/images/members/sara-reyes.webp"
@@ -249,3 +285,6 @@ members:
 
   - name: "Valeria Ramírez Gutiérrez"
     image: "/images/members/valeria-ramirez.webp"
+
+  - name: "Víctor Terrón Márquez"
+    image: "/images/members/victor-terron.webp"
