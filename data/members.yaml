@@ -74,6 +74,11 @@ administrators:
     image: "/images/admins/jairo-serrano.webp"
     linkedin: jairosp
 
+  - name: "Ricardo Sierra Ordóñez"
+    role: "Events Manager"
+    image: "/images/admins/ricardo-sierra.webp"
+    linkedin: ricardo-sierra-ordonez
+
 collaborators:
   - name: "Araceli Guerrero Morato"
     image: "/images/admins/araceli-guerrero.webp"
